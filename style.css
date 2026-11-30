@@ -577,7 +577,7 @@ section {
     display: inline-block;
     margin-top: 16px;
     padding: 10px 20px;
-    background-color: var(--primary-color);
+    background-color: #38785B;
     color: var(--white);
     text-decoration: none;
     font-size: 14px;
@@ -587,6 +587,6 @@ section {
 }
 
 .project-btn:hover {
-    background-color: var(--primary-dark);
+    background-color: #285640;
     color: var(--white);
 }
